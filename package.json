@@ -1,0 +1,7 @@
+{
+  "name": "zoros-play",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": { "start": "node --disable-warning=ExperimentalWarning zoros-launcher.txt" }
+}
